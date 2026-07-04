@@ -1,0 +1,14 @@
+body {
+    font-family: Arial,  sans-serif; /* Font family */
+    font-size: 11px; /* O tamanho da fonte principal<p></p> tag  */
+    background-color: #a8cbff; /* A cor do plano de fundo da página */
+    color: #333333; /* A cor do texto */ 
+}
+h1 {
+    color: #0008ff; /* A cor do cabeçalho */
+    font-size: 30px; /* A cor da fonte do cabeçalho */
+    font-family: Arial, Helvetica, sans-serif /* A font usada no cabeçalho*/
+}
+img{
+    width: 300px;
+}
